@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Apps for running game servers on Unraid. **Altarwatch** is a status page for an Enshrouded dedicated server: whether it's up and who's on, charts of how it runs, and a map of your Flame Altars read from the world save. Each app's support thread is linked on its page; bugs can also go to the app's GitHub issues.</Profile>
+  <Icon>https://raw.githubusercontent.com/Kombuchelada/unraid-templates/main/images/altarwatch.png</Icon>
+  <WebPage>https://github.com/Kombuchelada/unraid-templates</WebPage>
+  <Forum>https://forums.unraid.net/topic/201612-support-altarwatch-a-status-page-for-your-enshrouded-server/</Forum>
+</CommunityApplications>
